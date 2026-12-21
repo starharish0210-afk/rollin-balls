@@ -1,5 +1,40 @@
 # Merbl project (rollin balls)
 A small desk sized marble path way and it will make you happy
+# Rollin Balls
+
+A 3D marble race track designed to make a simple rolling marble a lot more interesting.
+
+Rollin Balls is a project where marbles travel through different sections of a track, including spirals, stairs, funnels and a Plinko-style section. I wanted to build something that was fun to watch but also interesting to design and put together.
+
+# The Design
+
+The track is designed around 8 mm marbles, with 9 mm-wide channels to let them move through the different sections.
+
+The design includes several individual parts:
+
+Base
+
+Funnel
+
+Plinko board
+
+Spiral track
+
+Stairs
+
+Connecting rods
+
+Track sections
+
+Each part has been designed separately so the full structure can be assembled together.
+
+## Problems Faced
+
+I had some problems getting all the parts to fit together properly. Designing the marble paths was also a bit difficult because I had to make sure the marbles could roll without getting stuck. I had to change some dimensions and redo a few things because they weren't fitting the way I expected.
+
+## What I Learned
+
+I learned how to design different parts in CAD and put them together as one assembly. I also understood that even a small mistake in measurements can affect the whole project. I got better at figuring out what was wrong and fixing it instead of just leaving it as it was.
 <img width="1920" height="1028" alt="image" src="https://github.com/user-attachments/assets/dd3a8b2f-3728-432c-b12f-443900d94c1e" />
 <img width="908" height="718" alt="image" src="https://github.com/user-attachments/assets/368d0ed9-c91a-4f4c-b262-e006ae98db41" />
 <img width="1920" height="1026" alt="image" src="https://github.com/user-attachments/assets/a7da6fd5-fdae-4ac7-9941-9f72b0c37955" />
